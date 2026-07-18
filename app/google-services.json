@@ -1,0 +1,29 @@
+{
+    "project_info": {
+        "project_number": "558472520973",
+        "project_id": "aicallguardian",
+        "storage_bucket": "aicallguardian.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:558472520973:android:34b6fe643e91110dbf7c44",
+                "android_client_info": {
+                    "package_name": "com.kuldeep.aicallguardian"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyB1nTK9omdagQ6LqKD61fleWmqoXd0K-5w"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}

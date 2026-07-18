@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">AI Call Guardian</string>
+    <string name="app_name_hindi">AI कॉल गार्डियन</string>
+    <string name="protection_active">सुरक्षा सक्रिय है</string>
+    <string name="protection_inactive">सुरक्षा निष्क्रिय</string>
+    <string name="scam_detected">🚨 धोखाधड़ी कॉल!</string>
+    <string name="start_protection">सुरक्षा शुरू करें</string>
+    <string name="stop_protection">सुरक्षा बंद करें</string>
+    <string name="end_call">काट दो!</string>
+    <string name="speaker_on">स्पीकर ऑन</string>
+    <string name="tts_alert">धोखाधड़ी कॉल है! तुरंत काट दो!</string>
+    <string name="risk_high">उच्च जोखिम</string>
+    <string name="risk_medium">मध्यम जोखिम</string>
+    <string name="risk_low">निम्न जोखिम</string>
+    <string name="notification_monitor_title">AI Call Guardian — सक्रिय</string>
+    <string name="notification_monitor_text">धोखाधड़ी से सुरक्षित</string>
+    <string name="perm_record_audio">माइक्रोफ़ोन अनुमति आवश्यक है</string>
+    <string name="perm_phone_state">फ़ोन स्थिति अनुमति आवश्यक है</string>
+    <string name="perm_overlay">ओवरले अनुमति आवश्यक है</string>
+</resources>
